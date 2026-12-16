@@ -1,0 +1,6 @@
+- insert:
+    - id: tailscale-remote
+      name: '@tunging/dsh-tailscale-remote'
+      config:
+        gatewayPort: 38999
+        servePort: 8443

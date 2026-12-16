@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tailscale 远程访问",
+    "description": "通过 Tailscale Serve HTTPS 把现有 DSH Web UI 发布到你的 tailnet，并显示手机扫码二维码。打开 设置 → 远程访问 即可连接。插件会启动一个只监听本机回环地址的网关，并让 Tailscale Serve 在配置的 HTTPS 端口（默认 8443）上发布它；停用插件时会移除该映射。只有 tailnet 内的设备能连接，链接包含每个进程独立的登录令牌，请勿外传。需要 Tailscale 正在运行，并已启用 MagicDNS 与 HTTPS 证书。"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "name": "@tunging/dsh-tailscale-remote",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Publish the existing DeepSeek Harness Web UI to phones on your Tailscale network over Tailscale Serve HTTPS.",
+  "icon": "./icon.svg",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "tailscale",
+    "remote-access",
+    "pwa",
+    "cordis"
+  ],
+  "author": "Tunging (https://github.com/Tunging)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tunging/dsh-tailscale-remote.git"
+  },
+  "homepage": "https://github.com/Tunging/dsh-tailscale-remote#readme",
+  "bugs": {
+    "url": "https://github.com/Tunging/dsh-tailscale-remote/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "PUBLISHING.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22.19",
+    "dsh": ">=0.2.2-rc.2 <0.3.0"
+  },
+  "dependencies": {
+    "qrcode": "1.5.4"
+  }
+}

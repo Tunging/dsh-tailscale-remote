@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tailscale remote access",
+    "description": "Publishes the existing DSH Web UI to your tailnet over Tailscale Serve HTTPS and shows a phone QR code. Open Settings → Remote access to connect. The plugin starts a loopback-only gateway and asks Tailscale Serve to publish it on its configured HTTPS port (8443 by default); it removes that mapping when disabled. Only tailnet devices can connect, and the link contains a per-process login token, so keep it private. Requires Tailscale running with MagicDNS and HTTPS certificates."
+  }
+}
